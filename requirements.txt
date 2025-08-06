@@ -1,0 +1,16 @@
+ipykernel
+pandas==2.3.1
+numpy==2.2
+scikit-learn==1.7.1
+imbalanced-learn
+lightgbm==4.6.0
+matplotlib==3.10.5
+seaborn==1.17.0
+catboost==1.2.8
+xgboost==3.0.3
+shap==0.48.0
+fastapi==0.116.1
+requests==2.32.4
+uvicorn==0.35.0
+streamlit==1.48.0
+joblib
